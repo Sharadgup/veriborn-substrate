@@ -8,7 +8,7 @@
 
 **Author:** Sharad Gupta — Independent AI & Theoretical Computer Science Researcher, Jabalpur, Madhya Pradesh, India  
 **ORCID:** [0009-0009-6860-6811](https://orcid.org/0009-0009-6860-6811) · **Portfolio:** [Research Monograph](https://sharadgup.github.io/sharad-gupta-research-monograph/) · **Companion Paper:** [*Knowledge vs. Intelligence* (Zenodo DOI: 10.5281/zenodo.25649298)](https://zenodo.org/records/25649298)
-
+[published paper (https://doi.org/10.5281/zenodo.25679403)
 ---
 
 ## Executive Summary
