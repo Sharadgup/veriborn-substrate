@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "VeriBORN v1.0: Verified Bounded Online Resolutive Neural Substrate for Zero-Pretraining Continual Adaptation"
+message: "If you use this software or benchmark suite in your research, please cite it as below."
+type: software
+authors:
+  - given-names: Sharad
+    family-names: Gupta
+    orcid: "https://orcid.org/0009-0009-6860-6811"
+    affiliation: "Independent AI & Theoretical Computer Science Researcher, Jabalpur, Madhya Pradesh, India"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/Sharadgup/veriborn-substrate"
+keywords:
+  - minimal-prior AI
+  - continual learning
+  - concept drift
+  - cross-modal predictive coding
+  - anti-hallucination backtracking
+  - pure python
